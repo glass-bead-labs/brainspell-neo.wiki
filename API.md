@@ -4,7 +4,11 @@ We're copying database queries from the original brainspell project to figure ou
 
 ### Example
 
+```
 /api/endpoint
 
 parameters: {this: 'that', foo: 0.0}
 returns: {'the-other': 2}
+```
+
+(See some_function in some_file.php:LINE_NO)
