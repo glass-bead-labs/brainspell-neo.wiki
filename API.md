@@ -19,23 +19,23 @@ returns: {'the-other': 2}
 
 Function User-Register //Checks if user is registered otherwise adds inputs to database 
 
-**Global:** {$dbname, $connection} // Global variables not passed as inputs
-**Parameters:** {'username','password','email'} 
-**Returns:** {"Exists" if credentials in system, otherwise function updates DB} 
+    **Global:** {$dbname, $connection} // Global variables not passed as inputs
+    **Parameters:** {'username','password','email'} 
+    **Returns:** {"Exists" if credentials in system, otherwise function updates DB} 
 
 (See User_Register in Brainspell.php: 69-99) 
 
 
 Function User_login()
-**Global:** {$dbname, $connection} 
-**Parameters:** {'username','password','row': mysqli_fetch_array($checklogin)} 
-**Returns:** {"Yes" if logged in, else "No"} 
+    **Global:** {$dbname, $connection} 
+    **Parameters:** {'username','password','row': mysqli_fetch_array($checklogin)} 
+    **Returns:** {"Yes" if logged in, else "No"} 
 
 (See User_login in Brainspell.php: 101-120
 
 Function home()
-**Global:** {$dbname, $rootdir, $connection} 
-**Parameters:** {$result: Count(*) from DB, $count: associative array of $result,
+    **Global:** {$dbname, $rootdir, $connection} 
+    **Parameters:** {$result: Count(*) from DB, $count: associative array of $result,
 
 
 
