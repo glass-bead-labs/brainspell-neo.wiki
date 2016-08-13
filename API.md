@@ -29,7 +29,9 @@ Function User-Register //Checks if user is registered otherwise adds inputs to d
 Function User_login()
 
 `**Global**: {$dbname, $connection} `
+
 `**Parameters**: {'username','password','row': mysqli_fetch_array($checklogin)} `
+
 `**Returns**: {"Yes" if logged in, else "No"} `
 
 (See User_login in Brainspell.php: 101-120
@@ -37,6 +39,7 @@ Function User_login()
 Function home()
 
 ``Global: {$dbname, $rootdir, $connection} ``
+
 ``Parameters: {$result: Count(*) from DB, $count: associative array of $result,``
 
 
