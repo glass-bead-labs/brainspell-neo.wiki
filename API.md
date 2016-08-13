@@ -19,18 +19,18 @@ returns: {'the-other': 2}
 
 ####Function User-Register //Checks if user is registered otherwise adds inputs to database 
 
-    **Global: {$dbname, $connection} // Global variables not passed as inputs
-    **Parameters:** {'username','password','email'} 
-    **Returns:** {"Exists" if credentials in system, otherwise function updates DB} 
+    Global: {$dbname, $connection} // Global variables not passed as inputs
+    Parameters: {'username','password','email'} 
+    Returns: {"Exists" if credentials in system, otherwise function updates DB} 
 
 (See User_Register in Brainspell.php: 69-99) 
 
 
 ####Function User_login()
 
-Global: {$dbname, $connection} 
-Parameters: {'username','password','row': mysqli_fetch_array($checklogin)} 
-Returns: {"Yes" if logged in, else "No"}
+    Global: {$dbname, $connection}  
+    Parameters: {'username','password','row': mysqli_fetch_array($checklogin)}   
+    Returns: {"Yes" if logged in, else "No"}
 
 (See User_login in Brainspell.php: 101-120
 
@@ -38,17 +38,18 @@ Returns: {"Yes" if logged in, else "No"}
 
 ####Function home()
 
-Global: {$dbname, $rootdir, $connection} 
-Parameters: {$result: Count(*) from DB, $count: associative array of $result, 
-Results: {Updates HTML to include articles indexed, username, and login status}
+    Global: {$dbname, $rootdir, $connection}   
+    Parameters: {$result: Count(*) from DB, $count: associative array of $result}   
+    Results: {Updates HTML to include articles indexed, username, and login status}  
 
 (See Home() in Brainspell.php: 266-296)
 
 
 ####Function article()
-Global: {$dbname, $rootdir, $connection} 
-Parameters: {$id: 'Article PMID/DOI'}
-Results: {mysqli_free_result($result): Articles matching PMID/DOI} 
+
+    Global: {$dbname, $rootdir, $connection}   
+    Parameters: {$id: 'Article PMID/DOI'}  
+    Results: {mysqli_free_result($result): Articles matching PMID/DOI}   
 
 (See Article() in Brainspell.php: 378-461)
 
@@ -56,8 +57,33 @@ Results: {mysqli_free_result($result): Articles matching PMID/DOI}
 
 ####Function article_json_pmid
 
-Global: {$dbname, $rootdir, $connection} 
-Parameters: {$pmid: Article PMID, 
+    Global: {$dbname, $rootdir, $connection}   
+    Parameters: {$pmid: Article PMID, $result: Articles matching PMID}  
+    Returns: {Articles matching PMID}   
+
+(See article_json_pmid in Brainspell.php: 463-490)
+
+
+####Function article_json_doi
+
+    Global: {$dbname, $rootdir, $connection}   
+    Parameters: {$DOI: Article DOI, $result: Articles matching DOI}  
+    Returns: {Articles Matching DOI}  
+ 
+(See article_json_pmid in Brainspell.php: 500-530)
+
+
+####Function search_lucene
+    Global: {$dbname, $connection}   
+    Parameters: {$result: articles matching PMID}   
+
+Insert into Database Feature  
+
+    Parameters: {Title, Authors, Abstract, Reference, PMID, DOI, NeuroSynthID, Experiments, Metadata)   
+    Result: {Inserts Given article into Database}  
+
+(See search_lucene in Brainspell.php: 536-600)
+
 
 
 
