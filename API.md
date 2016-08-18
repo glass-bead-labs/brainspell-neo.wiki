@@ -87,4 +87,23 @@ Insert into Database Feature
 
 
 
+###Admin_re_index_UserAction_in_Log_table.php
+    Global {$dbhost: 'localhost'; $dbname: 'brainspell'; $dbuser: 'root'; $dbpass: '*******'} 
+    Parameters: {$result: (select * from db where TYPE = "useraction"), $result2: Artiles matching given PMID}
+
+
+###Admin_upload_papers.php
+    Global {$dbhost: 'localhost'; $dbname: 'brainspell'; $dbuser: 'root'; $dbpass: '*******'} 
+    Parameters: {$result: All Articles from database; $record: PMID, DOI, Experiments, and Article Title} 
+    Parameters: {$q: Article Title, Experiments, PMID; $result2: Articles pertaining to $q in database} 
+
+
+
+    // Sets aspects
+
+
+
+
+
+
 
